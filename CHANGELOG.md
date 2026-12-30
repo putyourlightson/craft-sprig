@@ -1,5 +1,13 @@
 # Release Notes for Sprig
 
+## 3.7.4 - 2026-12-30
+
+> [!NOTE]
+> After updating, clear any page caches that contain Sprig components so their signatures are regenerated.
+
+- Updated htmx to version 2.0.11 ([release notes](https://github.com/bigskysoftware/htmx/releases/tag/v2.0.11)).
+- Fixed a [high-severity](https://github.com/craftcms/cms/security/policy#severity--remediation) vulnerability affecting the signing of Sprig requests. (GHSA-v4vm-m3mj-qj8j)
+
 ## 3.7.3 - 2026-07-15
 
 - Updated htmx to version 2.0.10 ([changelog](https://github.com/bigskysoftware/htmx/blob/master/CHANGELOG.md#2010---2026-04-21)).
